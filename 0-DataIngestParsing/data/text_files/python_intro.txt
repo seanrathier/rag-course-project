@@ -1,0 +1,10 @@
+Python Programming Introduction
+Python is a versatile programming language that is widely used for various applications, including web development, data analysis, artificial intelligence, and more.
+
+Key Features:
+- Easy to learn and use
+- Extensive libraries and frameworks
+- Strong community support
+- Cross-platform compatibility
+
+Python is widely used in various domains, including web development, data science, artificial intelligence, and more. 
